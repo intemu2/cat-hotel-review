@@ -10,6 +10,8 @@ import os
 import sys
 
 # The entry: one line, 111 characters, no trailing newline.
+# Gate allows 1-159 characters; 111 leaves 48 characters of headroom,
+# and the shorter text also wins exact ties on the leaderboard.
 ENTRY = (
     "Human staff devoted, bed warm, breakfast prompt; four stars until "
     "housekeeping folded the sunbeam I was saving."
